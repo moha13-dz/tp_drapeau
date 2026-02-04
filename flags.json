@@ -1,0 +1,6 @@
+[
+    { "pays": "France", "type": "vertical", "couleurs": ["blue", "white", "red"] },
+    { "pays": "Allemagne", "type": "horizontal", "couleurs": ["black", "red", "gold"] },
+    { "pays": "Italie", "type": "vertical", "couleurs": ["green", "white", "red"] },
+    { "pays": "Algerie", "type": "vertical", "couleurs": ["green", "white"] }
+]
